@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+
+    <nav id="menu"></nav>
+
+
+
+    <div id="filterBar">
+        <!-- search -->
+        <input type="text" id="filterSearch" placeholder="Search...">
+
+        <!-- sort A-Z -->
+        <button id="sortAZ">Sort A-Z</button>
+
+        <!-- genre select -->
+        <select id="filterGenre">
+            <option value="" selected disabled>All genres</option>
+            <option value="Fiction">Fiction</option>
+            <option value="Non-Fiction">Non-Fiction</option>
+            <option value="Science Fiction">Science Fiction</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Mystery">Mystery</option>
+        </select>
+    </div>
+
+    <form id="bookForm" onsubmit="addBook(event)">
+        <input type="text" id="title" placeholder="Title...">
+        <input type="text" id="author" placeholder="Author...">
+        <input type="number" id="price" placeholder="Price...">
+
+        <select id="genre">
+            <option value="" selected disabled>All genres</option>
+            <option value="Fiction">Fiction</option>
+            <option value="Non-Fiction">Non-Fiction</option>
+            <option value="Science Fiction">Science Fiction</option>
+            <option value="Fantasy">Fantasy</option>
+            <option value="Mystery">Mystery</option>
+        </select>
+
+        <input type="text" id="imgUrl" placeholder="ImageUrl...">
+
+        <button>Add book</button>
+    </form>
+
+    <div id="booksContainer"></div>
+
+    <div id="booksTable"></div>
+
+    <div id="booksInfo"></div>
+
+
+
+</body>
+
+</html>

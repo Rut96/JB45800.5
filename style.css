@@ -1,0 +1,380 @@
+/* === Reset & Base === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: #f0f2f5;
+    color: #333;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+/* === Nav Menu === */
+#menu {
+    display: flex;
+    gap: 4px;
+    background: #fff;
+    padding: 8px 12px;
+    border-radius: 12px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    margin-bottom: 20px;
+}
+
+#menu a {
+    text-decoration: none;
+    color: #5b8def;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    transition: background 0.2s, color 0.2s;
+}
+
+#menu a:hover {
+    background: #eef3ff;
+    color: #3a63c4;
+}
+
+/* === Filter Bar === */
+#filterBar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+#filterBar input,
+#filterBar select,
+#filterBar button {
+    padding: 8px 14px;
+    border: 1px solid #cdd5e0;
+    border-radius: 8px;
+    font-size: 14px;
+    background: #fff;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#filterBar input:focus,
+#filterBar select:focus {
+    border-color: #5b8def;
+}
+
+#filterBar button {
+    background: #5b8def;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+#filterBar button:hover {
+    background: #4a7adb;
+}
+
+/* === Book Form === */
+#bookForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    background: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    margin-bottom: 24px;
+}
+
+#bookForm input,
+#bookForm select {
+    padding: 8px 14px;
+    border: 1px solid #cdd5e0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#bookForm input:focus,
+#bookForm select:focus {
+    border-color: #5b8def;
+}
+
+#bookForm button {
+    padding: 8px 18px;
+    background: #5b8def;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#bookForm button:hover {
+    background: #4a7adb;
+}
+
+/* === Books Grid === */
+#booksContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+/* === Book Card === */
+.book {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.book:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.book img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.book .bookInfo {
+    padding: 12px 14px 4px;
+}
+
+.book .bookInfo h3 {
+    margin-bottom: 4px;
+    font-size: 16px;
+}
+
+.book .bookInfo p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 2px;
+}
+
+.book .bookBtns {
+    display: flex;
+    gap: 8px;
+    padding: 8px 14px 14px;
+}
+
+.book .bookBtns button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.2s;
+}
+
+.book .bookBtns button:first-child {
+    background: #e74c4c;
+    color: #fff;
+}
+
+.book .bookBtns button:first-child:hover {
+    background: #cf3b3b;
+}
+
+.book .bookBtns button:last-child {
+    background: #5b8def;
+    color: #fff;
+}
+
+.book .bookBtns button:last-child:hover {
+    background: #4a7adb;
+}
+
+/* === Table === */
+#booksTable {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+#booksTable table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#booksTable th {
+    background: #5b8def;
+    color: #fff;
+    text-align: left;
+    padding: 10px 14px;
+    font-size: 14px;
+    position: sticky;
+    top: 0;
+}
+
+#booksTable td {
+    padding: 10px 14px;
+    font-size: 14px;
+    border-bottom: 1px solid #eef1f5;
+}
+
+#booksTable tr:nth-child(even) {
+    background: #f7f9fc;
+}
+
+#booksTable tr:hover td {
+    background: #eef3ff;
+}
+
+/* === Info Section === */
+#booksInfo {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    padding: 16px 20px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+#booksInfo ul {
+    list-style: none;
+    padding-left: 8px;
+}
+
+#booksInfo ul li::before {
+    content: "•";
+    color: #5b8def;
+    margin-right: 8px;
+}
+
+/* === Page Headings === */
+h1 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 16px;
+}
+
+
+.imageClass {
+    background-color: lightcyan;
+    width: 200px;
+    border-radius: 50% ;
+}
+
+.imageClass img{    
+    width: 100px;
+    transition: border 0.2s;
+}
+
+.imageClass img:hover {
+    border: 10px solid red;
+}
+
+/* === Image Container (in book cards) === */
+.book .imgContainer {
+    overflow: hidden;
+}
+
+.book .imgContainer img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.book .imgContainer img:hover {
+    transform: scale(1.05);
+}
+
+/* === Add to Fav Button === */
+.book .addToFav {
+    padding: 0 14px 14px;
+}
+
+.book .addToFav button {
+    width: 100%;
+    padding: 6px 14px;
+    background: #f0ad4e;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.2s;
+}
+
+.book .addToFav button:hover {
+    background: #d9953a;
+}
+
+/* === Favorite Books === */
+#favBooks {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+/* === Clients Grid === */
+#clients {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.client {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+    padding: 16px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.client:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.client img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.client h3 {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.client p {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 2px;
+}
+
+/* === Chart === */
+#myChart {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    max-width: 700px;
+}
